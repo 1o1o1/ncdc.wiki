@@ -3,12 +3,15 @@
 ncdc - Ncurses Direct Connect Client
 
 **SYNOPSIS**
+
 ncdc [options]
 
 **DESCRIPTION**
+
 Ncdc is a modern and lightweight direct connect client with a friendly ncurses interface.
 
 **GETTING STARTED**
+
 This is a basic introduction for those who are new to ncdc. See the chapters below for a more detailed description of the available functionality.
 
 What you see when starting up ncdc is an input line where you can input commands and a log window where the results are displayed, much like a regular terminal. Commands within ncdc start with a slash (e.g. /help) and have tab completion to help you.
@@ -16,18 +19,25 @@ What you see when starting up ncdc is an input line where you can input commands
 The first thing you will want to do after starting ncdc for the first time is to setup some basic information and settings:
 
 /set nick MyNick
+
 /set description ncdc is awesome!
+
 /set connection 10
+
 /share "My Awesome Files" /path/to/files
+
 And if you have a direct connection to the internet or if your router allows port forwarding, you may also want to enable active mode:
 
 /set active_port 34194
+
 /set active true
+
 See the help text for each of the commands and settings for more information. Of course, all of the above settings are saved to the database and will be used again on the next run.
 
 To connect to a hub, use /open:
 
 /open ncdc adc://dc.blicky.net:2780/
+
 Here ncdc is the personal name you give to the hub, and the second argument the URL. This URL will be saved in the database, so the next time you want to connect to this hub, you can simply do /open ncdc. See the help text for /open and /connect for more information. If you want to automatically connect to a hub when ncdc starts up, use the autoconnect setting.
 
 Ncdc uses a tabbed interface: every hub opens in a new tab, and there are several other kinds of tabs available as well. The type of tab is indicated in the tab list on the bottom of the screen with a character prefix. Hubs, for example, are prefixed with a #. If a tab needs your attention, a colored exclamation mark is displayed before the tab name, different colors are used for different types of activity.
@@ -35,19 +45,25 @@ Ncdc uses a tabbed interface: every hub opens in a new tab, and there are severa
 Everything else should be fairly self-explanatory: To search for files, use the /search command. To browse through the user list of a hub, use /userlist or hit Alt+u. To browse someone's file list, use /browse or hit the 'b' key in the user list. And to monitor your upload and download connections, use /connections or hit Alt+n.
 
 **OPTIONS**
+
 -c, --session-dir= dir
+
 Use a different session directory. Defaults to the contents of the environment variable `$NCDC_DIR' or if this is unset to `$HOME/.ncdc'.
 
 -h, --help
+
 Display summary of options.
 
 -n, --no-autoconnect
+
 Don't automatically connect to hubs with the autoconnect option set.
 
 --no-bracketed-paste
+
 Disable bracketed pasting.
 
 -v, --version
+
 Display ncdc version.
 
 **GETTING CONNECTED**
